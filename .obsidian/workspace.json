@@ -1,0 +1,183 @@
+{
+  "main": {
+    "id": "54a11487b40a1bce",
+    "type": "split",
+    "children": [
+      {
+        "id": "1478659859de7aa7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4d781ebdc0e24245",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "554643e6e34f05d4",
+    "type": "split",
+    "children": [
+      {
+        "id": "78b68ce09d35fa5e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2bba50e0bcea2dbc",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "f9891da4d7967001",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "12c40a5d2d0eae9b",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "2efeb3b32fc32efe",
+    "type": "split",
+    "children": [
+      {
+        "id": "d8c8d34d326ab890",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0a9ae70cf2e16ada",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "A Review and Comparison of AI Enhanced Side Channel Analysis.pdf",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for A Review and Comparison of AI Enhanced Side Channel Analysis"
+            }
+          },
+          {
+            "id": "9c27aef5da7d9b7d",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "A Review and Comparison of AI Enhanced Side Channel Analysis.pdf",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from A Review and Comparison of AI Enhanced Side Channel Analysis"
+            }
+          },
+          {
+            "id": "b82bda6bdbbc8bd6",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "9bec3d3eb836275a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "A Review and Comparison of AI Enhanced Side Channel Analysis.pdf",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of A Review and Comparison of AI Enhanced Side Channel Analysis"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "2bba50e0bcea2dbc",
+  "lastOpenFiles": [
+    "Untitled",
+    "SoK Deep Learning-based Physical Side-channel Analysis.pdf",
+    "2025-08-24.md",
+    "A Review and Comparison of AI Enhanced Side Channel Analysis.pdf",
+    "(Down)A Comprehensive Study of Deep Learning for.pdf",
+    "(Down)Make some noise unleashing the power of convolutional neural networks for profiled side-channel analysis.pdf",
+    "How Diversity Affects Deep-Learning Side-Channel.pdf",
+    "Cross subkey side channel analysis.pdf",
+    "ChipWhisperer An Open-Source Platform for.pdf",
+    "An Enhanced Convolutional Neural Network in.pdf",
+    "Toward practical autoencoder-based side-channel analysis evaluations.pdf",
+    "Mind the Portability A Warrior's Guide through Realistic Profiled Side-channel Analysis.pdf"
+  ]
+}
