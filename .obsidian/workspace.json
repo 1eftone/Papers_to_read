@@ -11,10 +11,12 @@
             "id": "4d781ebdc0e24245",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "type": "pdf",
+              "state": {
+                "file": "(Down)A Review and Comparison of AI Enhanced Side Channel Analysis.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "(Down)A Review and Comparison of AI Enhanced Side Channel Analysis"
             }
           }
         ]
@@ -165,7 +167,7 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "2bba50e0bcea2dbc",
+  "active": "4d781ebdc0e24245",
   "lastOpenFiles": [
     "Untitled",
     "SoK Deep Learning-based Physical Side-channel Analysis.pdf",
